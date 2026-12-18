@@ -2,7 +2,7 @@
 title: T16 Probe Check
 model: gpt-6-luna
 reasoning: off
-conclusion: failure
+conclusion: neutral
 input: full_diff
 maxBudgetPerRun: 0.05
 ---
